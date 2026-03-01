@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LIDETU GEBEYE - Full Stack Developer & Video Editor</title>
+  
+  <!-- SEO meta tags -->
+  <meta name="description" content="Lidetu Gebeye - Full Stack Developer & Video Editor. Specializing in C#, Hospital Management Systems, and Web Applications.">
+  <meta name="author" content="Lidetu Gebeye">
+  
+  <!-- Fonts & Icons -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  
+  <!-- CSS -->
+  <link rel="stylesheet" href="styles.css">
+  
+  <style>
+    /* Additional style for image */
+    .profile-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 50%;
+    }
+  </style>
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="container">
+      <div class="nav-wrapper">
+        <a href="#" class="logo">LIDETU GEBEYE</a>
+        <ul class="nav-menu">
+          <li><a href="#home" class="active">Home</a></li>
+          <li><a href="#about">About Me</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact me</a></li>
+        </ul>
+        <div class="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="container">
+      <div class="hero-wrapper">
+        <div class="hero-content">
+          <span class="hero-greeting">HELLO, I AM</span>
+          <h1 class="hero-name">LIDETU GEBEYE</h1>
+          <h2 class="hero-title">I AM <span class="typed-text"></span><span class="cursor">|</span></h2>
+          <p class="hero-description">From Ethiopia. I'm a Full Stack Web developer and Video Editor who is passionate about creating stunning digital experiences with cutting-edge technology.</p>
+        </div>
+        <div class="hero-image">
+          <div class="image-upload-container">
+            <div class="image-preview" id="profilePhotoPreview">
+              <!-- YOUR PHOTO IS HERE -->
+              <img src="photo_2026-03-01_22-40-03.jpg" alt="Lidetu Gebeye" class="profile-img">
+            </div>
+            <!-- Optional: Keep upload for future changes -->
+            <label for="photoUpload" class="upload-btn" style="margin-top: 1rem;">
+              <i class="fas fa-camera"></i> Change Photo
+            </label>
+            <input type="file" id="photoUpload" accept="image/*" style="display: none;">
+            <button id="resetPhotoBtn" class="reset-photo-btn" style="display: none;">
+              <i class="fas fa-undo"></i> Reset
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Rest of your sections remain the same -->
+  <!-- ... -->
+  
+  <!-- JavaScript -->
+  
+
+  <!-- What I Do Section -->
+  <section id="about" class="services">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">WHAT I DO</span>
+        <h2 class="section-title">My Services</h2>
+      </div>
+
+      <div class="services-grid">
+        <!-- Service 1: Design Skills -->
+        <div class="service-card">
+          <h3 class="service-title">DESIGN SKILLS</h3>
+          <p class="service-description">Proficient in Figma design, creating sleek user interfaces and intuitive user experiences with a strong eye for aesthetics and usability. Video editing expert with professional tools.</p>
+          <a href="#contact" class="service-btn">Say Hello →</a>
+        </div>
+
+        <!-- Service 2: Full Stack Developer -->
+        <div class="service-card">
+          <h3 class="service-title">FULL-STACK DEVELOPER</h3>
+          <p class="service-description">I'm a Full Stack Web developer who is passionate about making error-free websites with 100% client satisfaction. Expert in C#, ASP.NET, and database management systems.</p>
+          <a href="#contact" class="service-btn">Say Hello →</a>
+        </div>
+
+        <!-- Service 3: Video Editor -->
+        <div class="service-card">
+          <h3 class="service-title">VIDEO EDITOR</h3>
+          <p class="service-description">Professional video editor with expertise in Adobe Premiere Pro, After Effects, and DaVinci Resolve. Creating engaging content with smooth transitions and cinematic effects.</p>
+          <a href="#contact" class="service-btn">Say Hello →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Portfolio Section -->
+  <section id="projects" class="portfolio">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">PORTFOLIO</span>
+        <h2 class="section-title">My Projects</h2>
+      </div>
+
+      <div class="portfolio-grid">
+        <!-- Project 1: E-Book Website -->
+        <div class="portfolio-card">
+          <div class="portfolio-image" style="background: linear-gradient(135deg, #00ff87, #60efff)"></div>
+          <div class="portfolio-content">
+            <h3 class="portfolio-title">E-BOOK PLATFORM</h3>
+            <p class="portfolio-subtitle">Online Digital Library</p>
+            <div class="portfolio-tags">
+              <span class="portfolio-tag">HTML/CSS</span>
+              <span class="portfolio-tag">JavaScript</span>
+              <span class="portfolio-tag">PHP</span>
+            </div>
+            <a href="#" class="project-link">Live Demo →</a>
+          </div>
+        </div>
+
+        <!-- Project 2: Canada Visa Website -->
+        <div class="portfolio-card">
+          <div class="portfolio-image" style="background: linear-gradient(135deg, #00f5a0, #00d9f5)"></div>
+          <div class="portfolio-content">
+            <h3 class="portfolio-title">CANADA VISA</h3>
+            <p class="portfolio-subtitle">Immigration Consultation Portal</p>
+            <div class="portfolio-tags">
+              <span class="portfolio-tag">C#</span>
+              <span class="portfolio-tag">ASP.NET</span>
+              <span class="portfolio-tag">SQL</span>
+            </div>
+            <a href="#" class="project-link">Live Demo →</a>
+          </div>
+        </div>
+
+        <!-- Project 3: Life Planner Web -->
+        <div class="portfolio-card">
+          <div class="portfolio-image" style="background: linear-gradient(135deg, #7f00ff, #e100ff)"></div>
+          <div class="portfolio-content">
+            <h3 class="portfolio-title">LIFE PLANNER</h3>
+            <p class="portfolio-subtitle">Personal Productivity App</p>
+            <div class="portfolio-tags">
+              <span class="portfolio-tag">C#</span>
+              <span class="portfolio-tag">.NET Core</span>
+              <span class="portfolio-tag">SQLite</span>
+            </div>
+            <a href="https://plannerlidetuweb.wuaze.com" target="_blank" class="project-link">Live Demo →</a>
+          </div>
+        </div>
+
+        <!-- Project 4: Hospital Management System -->
+        <div class="portfolio-card">
+          <div class="portfolio-image" style="background: linear-gradient(135deg, #00b09b, #96c93d)"></div>
+          <div class="portfolio-content">
+            <h3 class="portfolio-title">HOSPITAL MS</h3>
+            <p class="portfolio-subtitle">Complete Hospital Management</p>
+            <div class="portfolio-tags">
+              <span class="portfolio-tag">C#</span>
+              <span class="portfolio-tag">WinForms</span>
+              <span class="portfolio-tag">SQL Server</span>
+            </div>
+            <a href="#" class="project-link">GitHub →</a>
+          </div>
+        </div>
+
+        <!-- Project 5: Notepad Application -->
+        <div class="portfolio-card">
+          <div class="portfolio-image" style="background: linear-gradient(135deg, #11998e, #38ef7d)"></div>
+          <div class="portfolio-content">
+            <h3 class="portfolio-title">NOTEPAD APP</h3>
+            <p class="portfolio-subtitle">Advanced Notepad with Features</p>
+            <div class="portfolio-tags">
+              <span class="portfolio-tag">C#</span>
+              <span class="portfolio-tag">WinForms</span>
+              <span class="portfolio-tag">.NET</span>
+            </div>
+            <a href="#" class="project-link">GitHub →</a>
+          </div>
+        </div>
+
+        <!-- Project 6: Task Manager -->
+        <div class="portfolio-card">
+          <div class="portfolio-image" style="background: linear-gradient(135deg, #1d976c, #93f9b9)"></div>
+          <div class="portfolio-content">
+            <h3 class="portfolio-title">TASK MANAGER</h3>
+            <p class="portfolio-subtitle">Desktop Task Management</p>
+            <div class="portfolio-tags">
+              <span class="portfolio-tag">C#</span>
+              <span class="portfolio-tag">.NET</span>
+              <span class="portfolio-tag">SQLite</span>
+            </div>
+            <a href="#" class="project-link">GitHub →</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- C# Projects Row -->
+      <div class="csharp-row">
+        <div class="csharp-item">
+          <span class="csharp-title">C# DESKTOP</span>
+          <p class="csharp-desc">Hospital Management System</p>
+          <a href="#" class="project-link">View Project →</a>
+        </div>
+        <div class="csharp-item">
+          <span class="csharp-title">C# DESKTOP</span>
+          <p class="csharp-desc">Notepad Application</p>
+          <a href="#" class="project-link">View Project →</a>
+        </div>
+        <div class="csharp-item">
+          <span class="csharp-title">C# DESKTOP</span>
+          <p class="csharp-desc">Inventory Management</p>
+          <a href="#" class="project-link">View Project →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section class="testimonials">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">TESTIMONIALS</span>
+        <h2 class="section-title">What my Clients are saying?</h2>
+      </div>
+
+      <div class="testimonials-grid">
+        <!-- Testimonial 1 -->
+        <div class="testimonial-card">
+          <p class="testimonial-text">He is a very nice guy to work with. Thanks a lot for helping and I will do more business with you.</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">M</div>
+            <div class="author-info">
+              <h4>mdbvoston</h4>
+              <p>Designer</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonial 2 -->
+        <div class="testimonial-card">
+          <p class="testimonial-text">Great experience, highly recommend him. Worked through all my questions with me.</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">R</div>
+            <div class="author-info">
+              <h4>rossbrown</h4>
+              <p>Manager</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonial 3 -->
+        <div class="testimonial-card">
+          <p class="testimonial-text">Lidetu is always great to work with. He is extremely responsive and always returns his work in early! Great work quality as well. Thank you!</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">R</div>
+            <div class="author-info">
+              <h4>ryangladhill</h4>
+              <p>Manager</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact">
+    <div class="container">
+      <div class="contact-wrapper">
+        <div class="contact-left">
+          <h3 class="contact-heading">CONTACT</h3>
+          <h2 class="contact-title">Are You Looking For Your Business Online Presence? I am here. 😊</h2>
+        </div>
+        <div class="contact-right">
+          <div class="contact-info-card">
+            <h4 class="contact-name">Lidetu Gebeye</h4>
+            <p class="contact-role">Full Stack Developer & Video Editor</p>
+            
+            <div class="contact-detail">
+              <span class="contact-label">Freelance</span>
+              <span class="contact-value">Available Right Now</span>
+            </div>
+            
+            <div class="contact-detail">
+              <span class="contact-label">Email</span>
+              <span class="contact-value">lidetugebeye1212@gmail.com</span>
+            </div>
+            
+            <!-- Contact Form with FormSubmit -->
+            <div class="contact-form">
+              <h5>Send Message</h5>
+              <form action="https://formsubmit.co/lidetugebeye1212@gmail.com" method="POST">
+                <!-- Hidden fields -->
+                <input type="hidden" name="_subject" value="New message from your portfolio!">
+                <input type="hidden" name="_captcha" value="false">
+                <input type="hidden" name="_template" value="box">
+                <input type="hidden" name="_next" value="http://127.0.0.1:5501/thank-you.html">
+                
+                <!-- Form fields -->
+                <input type="text" name="name" placeholder="Your Name" required>
+                <input type="email" name="email" placeholder="Your Email" required>
+                <input type="text" name="subject" placeholder="Subject" required>
+                <textarea name="message" rows="4" placeholder="Your Message" required></textarea>
+                
+                <button type="submit" class="send-btn">
+                  <span>Send Message</span>
+                  <i class="fas fa-paper-plane"></i>
+                </button>
+              </form>
+              
+              <!-- Activation Helper -->
+              <div class="activation-message">
+                <i class="fas fa-info-circle"></i> 
+                <strong>First time?</strong> After sending, check your email to activate the form.
+              </div>
+            </div>
+            
+            <div class="contact-social">
+              <a href="#"><i class="fab fa-github"></i></a>
+              <a href="#"><i class="fab fa-linkedin-in"></i></a>
+              <a href="#"><i class="fab fa-twitter"></i></a>
+              <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>© All Rights Reserved 2024 - 2026 | Lidetu Gebeye</p>
+    </div>
+  </footer>
+
+  <!-- JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
