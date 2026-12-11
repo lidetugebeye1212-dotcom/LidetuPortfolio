@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lidetu Gebeye | Resume</title>
+<style>
+:root{--navy:#193b70;--ink:#172033;--muted:#596579;--line:#dce3ec;--paper:#fff}
+*{box-sizing:border-box}body{margin:0;background:#eef2f7;color:var(--ink);font:15px/1.55 Inter,Arial,sans-serif}
+.toolbar{max-width:1000px;margin:24px auto 12px;display:flex;justify-content:space-between;gap:12px;padding:0 20px}
+a,button{color:var(--navy)}.btn{border:0;border-radius:8px;background:var(--navy);color:white;padding:11px 16px;text-decoration:none;font-weight:700;cursor:pointer}
+.sheet{max-width:1000px;margin:0 auto 40px;background:var(--paper);box-shadow:0 12px 40px #17203318;display:grid;grid-template-columns:290px 1fr;min-height:1100px}
+aside{background:var(--navy);color:white;padding:38px 30px}main{padding:42px 44px}
+h1{font-size:34px;line-height:1.1;margin:0 0 5px;color:var(--navy);letter-spacing:.3px}
+.role{font-size:17px;font-weight:700;margin:0 0 28px;color:#35445c}
+h2{font-size:17px;color:var(--navy);text-transform:uppercase;letter-spacing:1px;border-bottom:2px solid var(--line);padding-bottom:7px;margin:28px 0 12px}
+aside h2{color:white;border-color:#ffffff55;margin-top:26px}
+p{margin:5px 0 10px}.muted{color:var(--muted)}.contact{overflow-wrap:anywhere}
+ul{padding-left:19px;margin:7px 0 12px}li{margin:4px 0}
+.project{margin:0 0 16px}.project h3{margin:0 0 3px;font-size:16px}.project p{margin:3px 0}
+.skill{margin:0 0 10px}.skill strong{display:block;margin-bottom:2px}
+@media(max-width:700px){.sheet{display:block;margin:0 10px 20px}aside,main{padding:26px 24px}.toolbar{margin-top:12px}}
+@media print{body{background:white}.toolbar{display:none}.sheet{margin:0;max-width:none;box-shadow:none;min-height:0;grid-template-columns:28% 72%}aside{print-color-adjust:exact;-webkit-print-color-adjust:exact}main{padding:30px}.sheet{break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="toolbar"><a href="index.html">← Back to portfolio</a><button class="btn" onclick="window.print()">Print / Save as PDF</button></div>
+<div class="sheet">
+<aside>
+<h2>Contact</h2><p class="contact">+251-931-236-364</p><p class="contact">lidetugebeye1212@gmail.com</p><p>Debre Markos, Ethiopia</p>
+<h2>Education</h2><p><strong>Debre Markos University</strong></p><p>B.Sc. in Software Engineering</p>
+<h2>Technical Skills</h2>
+<div class="skill"><strong>Languages</strong>Python, JavaScript (ES6+), C++, SQL</div>
+<div class="skill"><strong>Frontend</strong>React.js, HTML5, CSS3, responsive design, Tailwind CSS</div>
+<div class="skill"><strong>Backend</strong>Django, Django REST Framework, FastAPI, REST API design, JWT authentication, Node.js role-based access control</div>
+<div class="skill"><strong>Databases</strong>PostgreSQL, MySQL</div>
+<div class="skill"><strong>Cloud & DevOps</strong>Docker, containerized deployment</div>
+<div class="skill"><strong>Tools</strong>Git, GitHub, Postman, VS Code</div>
+<div class="skill"><strong>AI & Data</strong>Generative AI, Prompt Engineering, NumPy, Pandas, Python</div>
+<h2>Core Strengths</h2><ul><li>Project management</li><li>Effective communication</li><li>Critical thinking</li></ul>
+<h2>Languages</h2><p>Amharic — Fluent</p><p>English — Intermediate</p>
+</aside>
+<main>
+<h1>LIDETU GEBEYE</h1><p class="role">SOFTWARE ENGINEER</p>
+<h2>Profile</h2>
+<p>Software Engineering student passionate about full-stack development, backend systems, and clean UI design. Builds practical, scalable applications that solve real-world problems. Experienced in developing RESTful APIs and relational databases using Django, FastAPI, and PostgreSQL, and building responsive interfaces with React and Tailwind CSS. Exploring AI, Machine Learning, Data Analysis, and Generative AI using Python, NumPy, and Pandas. Focused on clean code, modular architecture, and creating impactful software solutions.</p>
+<h2>Projects</h2>
+<div class="project"><h3>DMU One Card System</h3><p class="muted">Web-based meal-distribution platform for university cafeterias</p><ul><li>Designed and built a web-based system to streamline cafeteria meal distribution at Debre Markos University.</li><li>Replaced manual meal-service handling with a centralized system for managing student meal access.</li></ul></div>
+<div class="project"><h3>Fasil Castle Ticket Booking Application</h3><p class="muted">React · Django REST Framework</p><ul><li>Built a full-stack ticket-booking application for visitors to Fasil Ghebbi, a UNESCO World Heritage site in Gondar.</li><li>Implemented visitor booking and staff ticket check-in workflows in one application.</li><li>Designed the REST API connecting the React client to booking and check-in logic.</li></ul></div>
+<div class="project"><h3>Ambagiorgis Town Smart Water Billing & Management System</h3><p>Digital platform for customer management, meter reading, billing, payment tracking, and administrative operations.</p><p>Replaces error-prone paper ledgers and slow billing cycles with a centralized, auditable workflow for municipal water utilities.</p></div>
+<div class="project"><h3>Telegram Water Billing Assistant</h3><ul><li>Telegram assistant for customers to check billing information and receive notifications.</li><li>Provides balance and billing-history lookup, due-date reminders, and payment confirmation alerts.</li><li>Uses secure account linking with the Django billing backend, Redis session state, and notification queuing.</li></ul></div>
+<div class="project"><h3>Hotel Management System</h3><p>Full-stack application using Java JSP, Servlets, and PostgreSQL with MVC architecture. Includes room booking, guest management, check-in/check-out, billing, payments, and an admin dashboard with revenue reporting.</p></div>
+<div class="project"><h3>AI-Powered Job Recommendation & Applicant Matching System</h3><p class="muted">Python, FastAPI, React, NLP, Scikit-learn</p><ul><li>Developed a platform that analyzes resumes and matches job seekers with relevant opportunities using NLP and machine learning.</li><li>Implemented skill extraction, job compatibility scoring, personalized recommendations, and skill-gap analysis.</li></ul></div>
+</main>
+</div>
+</body>
+</html>
